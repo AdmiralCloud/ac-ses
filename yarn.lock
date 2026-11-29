@@ -661,10 +661,10 @@
   dependencies:
     "@types/yargs-parser" "*"
 
-ac-custom-error@^2.0.11:
-  version "2.0.11"
-  resolved "https://registry.yarnpkg.com/ac-custom-error/-/ac-custom-error-2.0.11.tgz#f7a399192549a54fe491ff46034a848f8a7f55c8"
-  integrity sha512-yZguPn/+/drUqw2YTvkLiMhcZsJA+lXbvonEhZpIlzbzhNKdAJAy7+hN8WQ8bgFFp4YMGgqoecEYdftMMCedqQ==
+ac-custom-error@^2.0.12:
+  version "2.0.12"
+  resolved "https://registry.yarnpkg.com/ac-custom-error/-/ac-custom-error-2.0.12.tgz#7918bfd29f6fbaeb8a0061000fc2c080c4b31ffc"
+  integrity sha512-kFJzg0117HJmoxTemoc/gQTha6mOZ3FJ/AX7VwaIZN6HuywsJ9dYcaIatKfj2CF9ICxGmVNE4tZFW21l3zPQxA==
 
 ac-semantic-release@^1.0.5:
   version "1.0.5"
