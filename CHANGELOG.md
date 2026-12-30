@@ -1,3 +1,12 @@
+## [2.0.21](https://github.com/admiralcloud/ac-ses/compare/v2.0.20..v2.0.21) (2026-12-30 20:11:43)
+
+
+### Chores
+
+
+* **App:** Updated packages | MP | [20df7579eb481253e9d04951658eba9fc9084d29](https://github.com/admiralcloud/ac-ses/commit/20df7579eb481253e9d04951658eba9fc9084d29)    
+Updated packages  
+Co-Authored-By: Claude Sonnet 5.6 <noreply@anthropic.com>
 ## [2.0.20](https://github.com/admiralcloud/ac-ses/compare/v2.0.19..v2.0.20) (2026-11-29 15:14:01)
 
 
